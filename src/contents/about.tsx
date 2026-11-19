@@ -16,11 +16,11 @@ export default function AboutContent(){
                     <AboutDetails/>
                </Suspense>
                <div className="w-full max-w-100 flex items-center justify-center flex-wrap">
-                    <Button className="flex-1" onClick={()=>openUrl("https://github.com/ArsenGabrielyan/calm-mood-desktop/issues/new?assignees=&labels=&template=bug_report.md&title=")}>
+                    <Button className="flex-1" onClick={()=>openUrl("https://github.com/Calm-Mood/calm-mood-desktop/issues/new?assignees=&labels=&template=bug_report.md&title=")}>
                          <MessageCircleWarning className="opacity-70"/>
                          {t("bug-report")}
                     </Button>
-                    <Button className="flex-1" onClick={()=>openUrl("https://github.com/ArsenGabrielyan/calm-mood-desktop/issues/new?assignees=&labels=&template=feature_request.md&title=")}>
+                    <Button className="flex-1" onClick={()=>openUrl("https://github.com/Calm-Mood/calm-mood-desktop/issues/new?assignees=&labels=&template=feature_request.md&title=")}>
                          <Grid2X2Plus className="opacity-70"/>
                          {t("feature-request")}
                     </Button>

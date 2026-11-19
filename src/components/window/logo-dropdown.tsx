@@ -35,20 +35,20 @@ export default function LogoDropdown(){
                          <Globe className="text-muted-foreground opacity-70"/>
                          {t("dropdown.website")}
                     </DropdownMenuItem>
-                    <DropdownMenuItem onClick={()=>openUrl("https://github.com/ArsenGabrielyan/calm-mood-desktop")}>
+                    <DropdownMenuItem onClick={()=>openUrl("https://github.com/Calm-Mood/calm-mood-desktop")}>
                          <SiGithub className="text-muted-foreground opacity-70"/>
                          {t("dropdown.github-link")}
                     </DropdownMenuItem>
                     <DropdownMenuSeparator/>
-                    <DropdownMenuItem onClick={()=>openUrl("https://github.com/ArsenGabrielyan/calm-mood-desktop/blob/main/CONTRIBUTING.md")}>
+                    <DropdownMenuItem onClick={()=>openUrl("https://github.com/Calm-Mood/calm-mood-desktop/blob/main/CONTRIBUTING.md")}>
                          <Code className="text-muted-foreground opacity-70"/>
                          {t("dropdown.contribute")}
                     </DropdownMenuItem>
-                    <DropdownMenuItem onClick={()=>openUrl("https://github.com/ArsenGabrielyan/calm-mood-desktop/issues/new?assignees=&labels=&template=bug_report.md&title=")}>
+                    <DropdownMenuItem onClick={()=>openUrl("https://github.com/Calm-Mood/calm-mood-desktop/issues/new?assignees=&labels=&template=bug_report.md&title=")}>
                          <MessageCircleWarning className="text-muted-foreground opacity-70"/>
                          {t("dropdown.bug-report")}
                     </DropdownMenuItem>
-                    <DropdownMenuItem onClick={()=>openUrl("https://github.com/ArsenGabrielyan/calm-mood-desktop/issues/new?assignees=&labels=&template=feature_request.md&title=")}>
+                    <DropdownMenuItem onClick={()=>openUrl("https://github.com/Calm-Mood/calm-mood-desktop/issues/new?assignees=&labels=&template=feature_request.md&title=")}>
                          <Grid2X2Plus className="text-muted-foreground opacity-70"/>
                          {t("dropdown.feature-request")}
                     </DropdownMenuItem>

@@ -122,7 +122,7 @@ export default function UpdaterContent(){
                                    <RotateCw className={cn(isUpdating && "animate-spin")}/>
                                    {isUpdating ? t("buttons.update.pending") : t("buttons.update.original")}
                               </Button>
-                              <Button variant="secondary" size="icon" title={t("buttons.changelog")} onClick={async() => await openUrl("https://github.com/ArsenGabrielyan/calm-mood-desktop/blob/main/CHANGELOG.md")}>
+                              <Button variant="secondary" size="icon" title={t("buttons.changelog")} onClick={async() => await openUrl("https://github.com/Calm-Mood/calm-mood-desktop/blob/main/CHANGELOG.md")}>
                                    <ScrollText/>
                               </Button>
                          </ButtonGroup>   

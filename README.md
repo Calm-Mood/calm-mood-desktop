@@ -10,9 +10,9 @@
 <p align="center">
      <a href="https://calm-mood.vercel.app/">View Demo</a>
      &nbsp;&middot;&nbsp;
-     <a href="https://github.com/ArsenGabrielyan/calm-mood-desktop/issues/new?assignees=&labels=&template=bug_report.md&title=">Report bug</a>
+     <a href="https://github.com/Calm-Mood/calm-mood-desktop/issues/new?assignees=&labels=&template=bug_report.md&title=">Report bug</a>
      &nbsp;&middot;&nbsp;
-     <a href="https://github.com/ArsenGabrielyan/calm-mood-desktop/issues/new?assignees=&labels=&template=feature_request.md&title=">Request Feature</a>
+     <a href="https://github.com/Calm-Mood/calm-mood-desktop/issues/new?assignees=&labels=&template=feature_request.md&title=">Request Feature</a>
 </p>
 
 ![version][version-shield]
@@ -118,30 +118,30 @@ Distributed under the MIT License. See [LICENSE.md][license-url] for more inform
 [star-history-chart]: https://api.star-history.com/svg?repos=ArsenGabrielyan/calm-mood-desktop&type=Date
 [star-history-url]: https://api.star-history.com/svg?repos=ArsenGabrielyan/calm-mood-desktop&type=Date
 [contributors-shield]: https://img.shields.io/github/contributors/ArsenGabrielyan/calm-mood-desktop.svg?style=for-the-badge
-[contributors-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/graphs/contributors
+[contributors-url]: https://github.com/Calm-Mood/calm-mood-desktop/graphs/contributors
 [top-contributors]: https://contrib.rocks/image?repo=ArsenGabrielyan/calm-mood-desktop
 [forks-shield]: https://img.shields.io/github/forks/ArsenGabrielyan/calm-mood-desktop.svg?style=for-the-badge
-[forks-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/network/members
+[forks-url]: https://github.com/Calm-Mood/calm-mood-desktop/network/members
 [stars-shield]: https://img.shields.io/github/stars/ArsenGabrielyan/calm-mood-desktop.svg?style=for-the-badge
-[stars-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/stargazers
+[stars-url]: https://github.com/Calm-Mood/calm-mood-desktop/stargazers
 [issues-shield]: https://img.shields.io/github/issues/ArsenGabrielyan/calm-mood-desktop.svg?style=for-the-badge
-[issues-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/issues
+[issues-url]: https://github.com/Calm-Mood/calm-mood-desktop/issues
 [license-shield]: https://img.shields.io/github/license/ArsenGabrielyan/calm-mood-desktop?style=for-the-badge
-[license-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/blob/main/LICENSE.md
+[license-url]: https://github.com/Calm-Mood/calm-mood-desktop/blob/main/LICENSE.md
 [created-at-shield]: https://img.shields.io/github/created-at/ArsenGabrielyan/calm-mood-desktop?style=for-the-badge
 [repo-size-shield]: https://img.shields.io/github/repo-size/ArsenGabrielyan/calm-mood-desktop?style=for-the-badge
-[code-of-conduct-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/blob/main/CODE_OF_CONDUCT.md
-[contributing-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/blob/main/CONTRIBUTING.md
-[changelog-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/blob/main/CHANGELOG.md
+[code-of-conduct-url]: https://github.com/Calm-Mood/calm-mood-desktop/blob/main/CODE_OF_CONDUCT.md
+[contributing-url]: https://github.com/Calm-Mood/calm-mood-desktop/blob/main/CONTRIBUTING.md
+[changelog-url]: https://github.com/Calm-Mood/calm-mood-desktop/blob/main/CHANGELOG.md
 [website-url]: https://calm-mood.vercel.app/
 [version-shield]: https://img.shields.io/github/package-json/v/ArsenGabrielyan/calm-mood-desktop?style=for-the-badge
 [downloads-shield]: https://img.shields.io/github/downloads/ArsenGabrielyan/calm-mood-desktop/total?style=for-the-badge&label=Total%20Downloads
-[downloads-url]:https://github.com/ArsenGabrielyan/calm-mood-desktop/releases
+[downloads-url]:https://github.com/Calm-Mood/calm-mood-desktop/releases
 [status-shield]: https://img.shields.io/github/actions/workflow/status/ArsenGabrielyan/calm-mood-desktop/build.yml?style=for-the-badge
-[status-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/actions/workflows/build.yml
+[status-url]: https://github.com/Calm-Mood/calm-mood-desktop/actions/workflows/build.yml
 [commits-since-shield]: https://img.shields.io/github/commits-since/ArsenGabrielyan/calm-mood-desktop/latest?style=for-the-badge&color=%label=Commits%20since%20latest%20version
 [download-shield]: https://img.shields.io/github/downloads/ArsenGabrielyan/calm-mood-desktop/latest/total?style=for-the-badge&label=Download
-[download-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/releases/latest
+[download-url]: https://github.com/Calm-Mood/calm-mood-desktop/releases/latest
 
 <!-- Languages -->
 [tauri-shield]: https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=Tauri&logoColor=white

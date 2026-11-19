@@ -18,7 +18,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ### Fixed
 - An Input validation bug on Pomodoro when typing seconds manually
 
-[0.4.2]: https://github.com/ArsenGabrielyan/calm-mood-desktop/releases/tag/v0.4.2
+[0.4.2]: https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.4.2
 
 ---
 
@@ -37,7 +37,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - **Sounds List** - Optimized Skeleton loader
 - **About Page** - Updated Skeleton loader
 
-[0.4.1]: https://github.com/ArsenGabrielyan/calm-mood-desktop/releases/tag/v0.4.1
+[0.4.1]: https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.4.1
 
 ---
 
@@ -52,7 +52,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Sound Card UI
 - Sounds page loader
 
-[0.4.0]: https://github.com/ArsenGabrielyan/calm-mood-desktop/releases/tag/v0.4.0
+[0.4.0]: https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.4.0
 
 ---
 
@@ -69,7 +69,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - **Logo Dropdown** - Added links to make dropdown items work
 - **Calm Mood UI** - Improved UI/UX Responsibility
 
-[0.3.0]: https://github.com/ArsenGabrielyan/calm-mood-desktop/releases/tag/v0.3.0
+[0.3.0]: https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.3.0
 
 ---
 
@@ -83,7 +83,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ### Improved
 - **Sound Assets** - Trimmed from **~77MB** to **72.8MB**
 
-[0.2.1]: https://github.com/ArsenGabrielyan/calm-mood-desktop/releases/tag/v0.2.1
+[0.2.1]: https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.2.1
 
 ---
 
@@ -102,7 +102,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ### Improved
 - Window Wrapper - Added more buttons with similar design
 
-[0.2.0]: https://github.com/ArsenGabrielyan/calm-mood-desktop/releases/tag/v0.2.0
+[0.2.0]: https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.2.0
 
 ---
 
@@ -117,4 +117,4 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
   - Header Image
   - Installer Icon
 
-[0.1.0]: https://github.com/ArsenGabrielyan/calm-mood-desktop/releases/tag/v0.1.0
+[0.1.0]: https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.1.0

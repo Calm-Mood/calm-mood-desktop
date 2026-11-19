@@ -59,7 +59,7 @@ When submitting a PR:
 
 1. Fork the repository and clone your fork:
       ```bash
-      git clone https://github.com/ArsenGabrielyan/calm-mood-desktop.git
+      git clone https://github.com/Calm-Mood/calm-mood-desktop.git
       cd calm-mood-desktop
       ```
 2. Install dependencies:
@@ -151,11 +151,11 @@ Take a deep breath, enjoy the process — and let’s make something beautiful t
 Thanks for making Calm Mood Desktop better!
 
 <!-- Reference Links -->
-[armenian-base-json]: https://github.com/ArsenGabrielyan/calm-mood-desktop/blob/main/i18n/hy.json
-[english-base-json]: https://github.com/ArsenGabrielyan/calm-mood-desktop/blob/main/i18n/en.json
-[issues-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/issues
-[new-feature-request-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/issues/new?assignees=&labels=&template=feature_request.md&title=
-[code-of-conduct-url]: https://github.com/ArsenGabrielyan/calm-mood-desktop/blob/main/CODE_OF_CONDUCT.md
+[armenian-base-json]: https://github.com/Calm-Mood/calm-mood-desktop/blob/main/i18n/hy.json
+[english-base-json]: https://github.com/Calm-Mood/calm-mood-desktop/blob/main/i18n/en.json
+[issues-url]: https://github.com/Calm-Mood/calm-mood-desktop/issues
+[new-feature-request-url]: https://github.com/Calm-Mood/calm-mood-desktop/issues/new?assignees=&labels=&template=feature_request.md&title=
+[code-of-conduct-url]: https://github.com/Calm-Mood/calm-mood-desktop/blob/main/CODE_OF_CONDUCT.md
 
 > GitHub [@ArsenGabrielyan](https://github.com/ArsenGabrielyan) &nbsp;&middot;&nbsp;
 > [Arsen's Website](https://arsen-2005.vercel.app)
