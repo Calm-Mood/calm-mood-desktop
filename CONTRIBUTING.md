@@ -113,8 +113,8 @@ PRs are reviewed with kindness and calmness 💚
    ```
 6. Make sure to give yourself a credit.
    Examples in other Languages:
-   - 🇷🇺 Russian: `Перевод на Русском: Арсен Г. - https://github.com/ArsenGabrielyan`
-   - 🇦🇲 Armenian: `Թարգմանությունը՝ Արսեն Գ․-ի - https://github.com/ArsenGabrielyan`
+   - 🇷🇺 Russian: `Перевод на Русском: Арсен Г. - https://github.com/Arsen-2005`
+   - 🇦🇲 Armenian: `Թարգմանությունը՝ Արսեն Գ․-ի - https://github.com/Arsen-2005`
    Make sure the credit for the translation is unique :-)
 7. Test by switching to your new language and tweaking some translations.
 8. Submit a PR for review!
@@ -157,5 +157,5 @@ Thanks for making Calm Mood Desktop better!
 [new-feature-request-url]: https://github.com/Calm-Mood/calm-mood-desktop/issues/new?assignees=&labels=&template=feature_request.md&title=
 [code-of-conduct-url]: https://github.com/Calm-Mood/calm-mood-desktop/blob/main/CODE_OF_CONDUCT.md
 
-> GitHub [@ArsenGabrielyan](https://github.com/ArsenGabrielyan) &nbsp;&middot;&nbsp;
+> GitHub [@Arsen-2005](https://github.com/Arsen-2005) &nbsp;&middot;&nbsp;
 > [Arsen's Website](https://arsen-2005.vercel.app)
