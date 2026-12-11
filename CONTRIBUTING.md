@@ -158,4 +158,4 @@ Thanks for making Calm Mood Desktop better!
 [code-of-conduct-url]: https://github.com/Calm-Mood/calm-mood-desktop/blob/main/CODE_OF_CONDUCT.md
 
 > GitHub [@Arsen-2005](https://github.com/Arsen-2005) &nbsp;&middot;&nbsp;
-> [Arsen's Website](https://arsen-2005.vercel.app)
+> [Arsen's Website](https://arsen-2005.github.io)

@@ -24,7 +24,7 @@ export default function AboutContent(){
                          <Grid2X2Plus className="opacity-70"/>
                          {t("feature-request")}
                     </Button>
-                    <Button className="flex-1" onClick={()=>openUrl("https://calm-mood.vercel.app")}>
+                    <Button className="flex-1" onClick={()=>openUrl("https://calm-mood.github.io")}>
                          <Globe className="opacity-70"/>
                          {t("website")}
                     </Button>

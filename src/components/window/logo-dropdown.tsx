@@ -31,7 +31,7 @@ export default function LogoDropdown(){
                               {t("dropdown.check-updates")}
                          </Link>
                     </DropdownMenuItem>
-                    <DropdownMenuItem onClick={()=>openUrl("https://calm-mood.vercel.app")}>
+                    <DropdownMenuItem onClick={()=>openUrl("https://calm-mood.github.io")}>
                          <Globe className="text-muted-foreground opacity-70"/>
                          {t("dropdown.website")}
                     </DropdownMenuItem>
